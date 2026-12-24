@@ -1,22 +1,33 @@
-Hola, soy Leandro 👋
+# Hola, soy Leandro 👋
 
-Estudiante de Ingeniería en Sistemas de Información en la UTN FRRo, enfocado en Data Engineering, automatización de procesos y desarrollo de pipelines ETL.
+Estudiante de **Ingeniería en Sistemas de Información en la UTN FRRo**, interesado en la ingeniería de datos, el análisis de información y el desarrollo de soluciones basadas en software.
 
-🛠️ Tecnologías y Herramientas
+Mi formación combina programación, algoritmos, matemática y estadística. Me interesa especialmente trabajar con datos, comprender problemas y desarrollar soluciones que permitan transformar información en conocimiento útil.
 
-• Lenguajes y Datos: Python, SQL (MySQL, PostgreSQL)
-• Análisis y Procesamiento: Pandas, NumPy, SciPy
-• Desarrollo Web: React, Vite, FastAPI
-• Control de Versiones y Entorno: Git, GitHub, Docker, PowerShell
+## 🛠️ Tecnologías y herramientas
 
-📌 En qué estoy trabajando
+- **Lenguajes:** Python, SQL, JavaScript.
+- **Datos y análisis:** Pandas, NumPy, SciPy.
+- **Bases de datos:** MySQL, PostgreSQL.
+- **Desarrollo:** React, Node.js, Vite, FastAPI.
+- **Herramientas:** Git, GitHub, Docker, PowerShell, Excel.
 
-• Diseño y desarrollo de pipelines ETL y modelado de bases de datos relacionales.
-• Automatización de reportes operativos y análisis estadístico aplicado a negocios reales.
-• Proyectos de optimización y desarrollo web con React + Python.
+## 📚 Formación y áreas de interés
 
-📫 Contacto
+- Programación, paradigmas y diseño de algoritmos.
+- Algoritmos genéticos y técnicas de optimización.
+- Probabilidad, estadística y análisis numérico.
+- Modelado de bases de datos relacionales y consultas SQL.
+- Ingeniería de datos, procesos ETL y automatización.
 
-• Portfolio: https://l-carrion-dev.vercel.app/
-• LinkedIn: https://www.linkedin.com/in/leandro-c-82a88a270/
-• Email: leandro.lescano1988@gmail.com
+## 💻 Proyectos
+
+- **Algoritmos Genéticos:** trabajo académico sobre técnicas de optimización y algoritmos evolutivos.
+- **Desarrollo de Software:** aplicación web desarrollada con React, Node.js y MySQL como proyecto universitario.
+- **Portfolio personal:** desarrollo con React y Vite para documentar mi formación y proyectos.
+
+## 📫 Contacto
+
+- **Portfolio:** https://l-carrion-dev.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/leandro-c-82a88a270/
+- **Email:** leandro.lescano1988@gmail.com
