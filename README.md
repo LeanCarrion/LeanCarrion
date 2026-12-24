@@ -17,6 +17,6 @@ Estudiante de Ingeniería en Sistemas de Información en la UTN FRRo, enfocado e
 
 📫 Contacto
 
-• Portfolio: tu-portfolio.vercel.app
-• LinkedIn: linkedin.com/in/tu-usuario
-• Email: tu-email@ejemplo.com
+• Portfolio: https://l-carrion-dev.vercel.app/
+• LinkedIn: https://www.linkedin.com/in/leandro-c-82a88a270/
+• Email: leandro.lescano1988@gmail.com
